@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-himti-bg: #121316;
+  --color-himti-surface: rgba(255, 255, 255, 0.03);
+  --color-himti-green: #18a800;
+  --color-himti-green-dark: #0c5400;
+  --color-himti-text: #dde5e9;
+  --color-himti-muted: #6b7588;
+  --color-himti-faq: #8f90a6;
+  --color-himti-meta: #797979;
+  --color-himti-border: #3a3a3c;
+
+  --color-pedia-bg: #f8f8f8;
+  --color-pedia-input: #fafafa;
+  --color-pedia-border: #d5d5d5;
+  --color-pedia-muted: #737373;
+
+  --font-sans: var(--font-poppins), "Poppins", Arial, sans-serif;
+  --font-mono: var(--font-poppins), "Poppins", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121316;
+  color: #dde5e9;
+  font-family: var(--font-poppins), "Poppins", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.striped-placeholder {
+  background-color: #e5e5e5;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #e5e5e5,
+    #e5e5e5 16px,
+    #c9c9c9 16px,
+    #c9c9c9 30px
+  );
+}
+
+.striped-placeholder-sm {
+  background-color: #e5e5e5;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #e5e5e5,
+    #e5e5e5 8px,
+    #c9c9c9 8px,
+    #c9c9c9 15px
+  );
 }

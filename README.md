@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="./public/assets/himti-cover.webp" alt="HIMTI Paramadina — Neocosmic Showcase" width="100%" />
 
-## Getting Started
+  <h1>HIMTI Paramadina — Neocosmic</h1>
 
-First, run the development server:
+  <p>
+    Website resmi profil organisasi &amp; <strong>Himtipedia</strong> untuk
+    Himpunan Mahasiswa Teknik Informatika Universitas Paramadina periode 2024/2025
+    (<em># A Team Like No Other</em>).
+  </p>
+</div>
+
+## Fitur &amp; Halaman
+
+- **`/` — Compro Home (Desktop &amp; Mobile)**
+  - Hero section dark theme (`#121316`) dengan aksen hijau (`#18A800`) dan floating navbar 3 kartu (desktop) / menu mobile hijau.
+  - Upcoming Events (`HIMTI IT Fest Competition 4.0`, `HIMTI GO!`).
+  - Read Our Articles dengan thumbnail `blog.png` dan tautan ke seluruh artikel.
+  - Featured Programs, daftar mitra kerja sama (`in cooperation with`), bagian FAQs, dan footer alamat kampus.
+- **`/himtipedia` — Himtipedia Home**
+  - Tema terang (`#F8F8F8`) dengan hero foto tim, kolom pencarian interaktif, dan grid 6 kategori.
+- **`/himtipedia/profil-organisasi` — Profil Organisasi**
+  - Sidebar tahun kepengurusan (`2024/2025`–`2015/2016`), informasi organisasi, dan accordion interaktif (Nama Kabinet, Visi, Misi, Tujuan Strategis, serta Struktur Organisasi lengkap dengan Fungsi &amp; Wewenang tiap divisi).
+- **`/himtipedia/kepengurusan` — Kepengurusan**
+  - Sidebar tahun kepengurusan dan accordion daftar pengurus untuk Eksekutif serta 6 departemen.
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org) (App Router, Turbopack)
+- [React 19](https://react.dev)
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS v4](https://tailwindcss.com)
+- Font **Poppins** via `next/font/google`
+
+## Menjalankan Secara Lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser untuk melihat hasilnya.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build Produksi &amp; Lint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run build
+npm run start
+```
